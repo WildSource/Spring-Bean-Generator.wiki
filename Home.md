@@ -1,4 +1,4 @@
-Welcome to the Spring-Bean-Generator wiki!
+1. 1. * Welcome to the Spring-Bean-Generator wiki!
 
 Usage: (suppose the bean we want to generate is named eternity) (all bean name must be capitalized when used as a parameter to the jar)
 
